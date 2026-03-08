@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="https://i.pinimg.com/736x/7b/ec/f4/7becf429dba530a3b79dc0e327f0c545.jpg">
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+
+<main>
+
+    <div class="container">
+    <header>
+        <h1>Jellian jade I. Lobo</h1>
+        <p><i>Your failure is not the finish line.</i></p>
+        <button id="theme-toggle">
+            <span class="circle"></span>
+        </button>
+    </header>
+    </div>
+
+<div class="container">
+    <nav class="menu">
+        <button class="menu-toggle">☰</button>
+        <a href="#About">About</a>
+        <a href="#Projects">Projects</a>
+        <a href="#Contact">Contact</a>
+    </nav>
+</div>
+
+<div class="container">
+    <div class="about">
+        <section id="About">
+            <h1>About Me</h1>
+            <p>I am an aspiring student currently learning web development and programming. 
+                I am passionate about learning new technologies and improving my skills every day.</p>
+        </section> 
+    </div>   
+</div>
+
+
+<section id="Projects">
+    <div class="project-title"> 
+        <h1>Projects</h1>
+    </div>   
+ 
+        <div class="progrid">
+            <div class="left-column">
+                <article>
+                    <h3>Project 1: To Do List</h3>
+                    <p>A simple to-do list application that helps users organize daily tasks. 
+                        It allows adding, completing, and deleting tasks easily.</p>
+                </article>
+                
+                <article>
+                    <h3>Project 2: Lending Management</h3>
+                    <p>This project is a basic lending management system designed to record borrowed amounts,
+                        track monthly interest, and manage payment schedules.
+                        It ensures monitoring of borrowing and repayments.</p>
+                </article>
+        </div>
+        
+        <div class="right-column">
+            <article>
+            <h3>Project 3: Book Tracker</h3>
+            <p>This is a simple system to manage borrowed books. It 
+                tracks due dates and ensures timely returns.</p>
+            </article>
+        </div>
+    </div>
+
+</section>
+    <div class="container">
+        <footer id="Contact">
+
+            <h1>Contact</h1>
+            <form onsubmit="return validateForm()">
+                <div class="form-row">
+                    <input type="text" id="name" placeholder="Name">
+                    <input type="email" id="email" placeholder="Email">
+                    <input type="submit" value="Submit">
+                </div>
+            </form>
+        </footer>
+    </div>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
